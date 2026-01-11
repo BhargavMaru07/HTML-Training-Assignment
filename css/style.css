@@ -1,0 +1,174 @@
+body {
+  background-color: #fafafa;
+}
+
+/* image  */
+.image-wrapper {
+  border: 20px solid white;
+  border-radius: 50%;
+}
+
+.image-wrapper img {
+  max-width: 450px;
+}
+
+/* logib side  */
+.login-box {
+  max-width: 420px;
+}
+
+.logo-img {
+  height: 50px;
+}
+
+.login-para {
+  height: 100px;
+  width: inherit;
+  color: #3e3e3e;
+  letter-spacing: 0px;
+  font: normal normal 500 40px/45px Roboto;
+}
+
+.login-para span {
+  color: #c8242f;
+  font: normal normal 900 40px/35px Roboto;
+}
+
+.login-text {
+  font: normal normal normal 20px/33px Roboto;
+  letter-spacing: 0px;
+  color: #3e3e3e;
+}
+
+/* form */
+.form-input {
+  width: 430px;
+}
+
+.form-control {
+  height: 50px;
+}
+
+.login-btn {
+  background: #c8242f;
+  border: none;
+  border-radius: 23px;
+  width: 138px;
+  height: 45px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.smallText-muted {
+  font: normal normal normal 15px/20px Roboto;
+  letter-spacing: 0px;
+  color: #adadad;
+}
+
+.register {
+  text-decoration: none;
+}
+
+.form-control::placeholder {
+  color: #adadad;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #c8242f;
+  box-shadow: none;
+}
+
+@media (max-width: 992px) {
+  .image-wrapper {
+    border: 12px solid white;
+  }
+
+  .image-wrapper img {
+    max-width: 300px;
+  }
+
+  .login-section {
+    display: flex;
+    justify-content: center;
+  }
+  .login-para {
+    font: normal normal 500 30px/43px Roboto;
+  }
+
+  .login-para span {
+    font: normal normal 800 35px/35px Roboto;
+  }
+}
+
+@media (max-width: 577px) {
+  .image-section {
+    display: flex;
+    justify-content: center;
+  }
+
+  .image-wrapper {
+    border: 8px solid white;
+    position: relative;
+    top: 15px;
+  }
+
+  .image-wrapper img {
+    max-width: 270px;
+  }
+
+  .logo-img-div {
+    text-align: center;
+  }
+  .logo-img {
+    height: 45px;
+  }
+
+  .login-para {
+    text-align: center;
+    font: normal normal 500 25px/35px Roboto;
+    letter-spacing: 1px;
+  }
+  .login-para span {
+    font: normal normal 800 30px/35px Roboto;
+  }
+}
+
+@media (max-width: 500px) {
+  .image-section {
+    display: none;
+  }
+  .login-para {
+    text-align: center;
+    font: normal normal 500 20px/30px Roboto;
+    letter-spacing: 1px;
+    height: 80px;
+  }
+  .login-para span {
+    font: normal normal 800 25px/30px Roboto;
+  }
+
+  .login-text {
+    font: normal normal normal 20px/33px Roboto;
+    text-align: center;
+  }
+
+  .form-input {
+    width: auto;
+    height: 50px;
+  }
+
+  .login-btn-div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .login-btn {
+    width: 100%;
+  }
+
+  .register-div {
+    text-align: center;
+  }
+}

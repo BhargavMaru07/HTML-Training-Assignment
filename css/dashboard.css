@@ -1,0 +1,287 @@
+html {
+  overflow-x: hidden;
+}
+
+.list-dashboard {
+  background-color: #fff3f4;
+}
+
+.list-dashboard a {
+  color: #c8242f;
+  font-weight: 600;
+}
+
+/* content  */
+.content {
+  background-color: #fafafa;
+  padding: 40px;
+  min-height: calc(100vh - 80px);
+  flex: 1;
+  overflow-x: hidden;
+}
+
+.dashboard-heading {
+  padding: 0 0 20px 0;
+  font-weight: 700;
+}
+
+.cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cards {
+  background-color: white;
+  border-radius: 5px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 115px;
+}
+
+.cards img {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+}
+
+.number {
+  color: #3e3e3e;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.card-detail {
+  font: normal normal normal 15px/20px Roboto;
+  letter-spacing: 0px;
+  color: #3e3e3e;
+}
+
+/* Image Cards Section */
+.charts-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.chart-large {
+  flex: 1 1 65%;
+  min-width: 300px;
+}
+
+.chart-small {
+  flex: 1 1 30%;
+  min-width: 300px;
+}
+
+.image-card {
+  background-color: #ffffff;
+  border-radius: 5px;
+  height: 100%;
+}
+
+.sales {
+  color: #3e3e3e;
+  font-size: 22px;
+}
+
+.yearly {
+  color: #c8242f;
+  letter-spacing: 0px;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.data-graph {
+  max-width: 100%;
+  height: auto;
+}
+
+.sales {
+  color: #3e3e3e;
+  font-size: 22px;
+}
+
+.yearly {
+  color: #c8242f;
+  letter-spacing: 0px;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* second image  */
+.country {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 24px;
+  margin-top: 10px;
+}
+
+.country-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.round {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.usa {
+  background-color: #c8242f;
+}
+
+.canada {
+  background-color: #9bb96b;
+}
+
+.russia {
+  background-color: #f97316;
+}
+
+.india {
+  background-color: #f2c94c;
+}
+
+/* Invoices Table Styles */
+.invoices-section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.invoice {
+  color: #3e3e3e;
+  font-size: 22px;
+}
+.view-all {
+  font-size: 12px;
+  color: #c8242f;
+}
+
+.invoices-table {
+  background-color: white;
+  margin: 0;
+}
+
+.invoices-table thead th {
+  border-bottom: 1px solid #e0e0e0;
+  font-weight: 600;
+  color: #adadad;
+  padding: 12px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.invoices-table tbody td {
+  padding: 12px;
+  color: #3e3e3e;
+  font-size: 14px;
+}
+
+.invoices-table tbody tr {
+  border-bottom: 1px solid #e9e9e9;
+}
+
+.status-paid {
+  color: #28a745;
+  background-color: #ebffef;
+  padding: 5px 8px;
+  font-weight: 500;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.status-failed {
+  color: #c8242f;
+  background-color: #fff5f5;
+  padding: 5px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.status-pending {
+  color: #6c757d;
+  background-color: #f8f8f8;
+  padding: 5px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+/* Large Tablet - 3 cards + 2 cards */
+@media (max-width: 1200px) {
+  .cards-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablet Responsive */
+@media (max-width: 992px) {
+  .content {
+    padding: 30px;
+  }
+}
+
+/* Medium screens - 2 cards + 2 cards + 1 card */
+@media (max-width: 768px) {
+  .cards-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .invoices-table {
+    font-size: 12px;
+  }
+
+  .invoices-table thead th,
+  .invoices-table tbody td {
+    padding: 8px 4px;
+    font-size: 12px;
+  }
+
+  .number {
+    font-size: 16px;
+  }
+
+  .card-detail {
+    font-size: 13px;
+  }
+}
+
+/* Small Mobile - 1 card per row */
+@media (max-width: 576px) {
+  .cards-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    padding: 15px;
+  }
+
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 80px;
+    padding: 10px;
+  }
+
+  .invoices-table thead th,
+  .invoices-table tbody td {
+    padding: 6px 3px;
+    font-size: 11px;
+  }
+}
